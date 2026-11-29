@@ -1,0 +1,619 @@
+{
+  "status": "not_accepted_owner_identified_hair_geometry",
+  "art_source": "host_image:image_gen",
+  "raw_sha256": "f3601d8c6f76d9b458e1494b1d320c2c29d78d155582542091626d606a7fd1cb",
+  "reference_files": {
+    "trainer_f_e_64x96.webp": "cd56ac4a7b75f3a4c156b5ea55df4854c9c45f4eaaac4d9ae2aa780fc13bc0d2",
+    "trainer_f_n_64x96.webp": "81a7d28c47c99a3baecc629a4c84f6e33a4d886ac95fec2186e84a21eed82494",
+    "trainer_f_ne_64x96.webp": "66beae986213859c7794cc99ca22cf3e8e65af3839316e5dc752deec2d4e2da3",
+    "trainer_f_nw_64x96.webp": "047ec089f561103abb6e231520817d2a58ccba11080356aed854d43b454f9fb7",
+    "trainer_f_s_64x96.webp": "e16aae13abe62c54e4105a794cb6fd06d4df79babd87165e58e8fa75f4db332e",
+    "trainer_f_se_64x96.webp": "47c4e4649bcb630e617877217811bdd40732cdec76305beb7806c664cbdff2a6",
+    "trainer_f_se_alt_64x96.webp": "61094f449a09d2b949e1be46d6e584d3f1dc176c1a472d2f9faaf64379ac1c52",
+    "trainer_f_w_64x96.webp": "07eab55ebf5759337639d0f8fa644e2b1ed633f190bb3e28b9287ed4e8240045"
+  },
+  "canvas": [
+    64,
+    96
+  ],
+  "pivot": [
+    32,
+    94
+  ],
+  "ground_y": 93,
+  "normalization": {
+    "alpha_threshold": 128,
+    "raw_bbox": [
+      207,
+      114,
+      739,
+      1391
+    ],
+    "uniform_scale": 0.0696945967110415,
+    "rounded_size": [
+      37,
+      89
+    ],
+    "offset": [
+      14,
+      5
+    ],
+    "resampler": "nearest",
+    "isolated_samples_removed": [],
+    "halo_recolours": [
+      {
+        "xy": [
+          24,
+          8
+        ],
+        "before": [
+          246,
+          226,
+          221,
+          255
+        ],
+        "after": [
+          97,
+          78,
+          87,
+          255
+        ]
+      },
+      {
+        "xy": [
+          15,
+          26
+        ],
+        "before": [
+          194,
+          167,
+          164,
+          255
+        ],
+        "after": [
+          72,
+          56,
+          61,
+          255
+        ]
+      },
+      {
+        "xy": [
+          27,
+          30
+        ],
+        "before": [
+          230,
+          209,
+          216,
+          255
+        ],
+        "after": [
+          72,
+          56,
+          61,
+          255
+        ]
+      },
+      {
+        "xy": [
+          27,
+          31
+        ],
+        "before": [
+          246,
+          226,
+          221,
+          255
+        ],
+        "after": [
+          72,
+          56,
+          61,
+          255
+        ]
+      },
+      {
+        "xy": [
+          19,
+          42
+        ],
+        "before": [
+          168,
+          144,
+          155,
+          255
+        ],
+        "after": [
+          72,
+          56,
+          61,
+          255
+        ]
+      },
+      {
+        "xy": [
+          25,
+          8
+        ],
+        "before": [
+          248,
+          235,
+          230,
+          255
+        ],
+        "after": [
+          45,
+          39,
+          49,
+          255
+        ]
+      },
+      {
+        "xy": [
+          14,
+          26
+        ],
+        "before": [
+          138,
+          124,
+          142,
+          255
+        ],
+        "after": [
+          43,
+          29,
+          25,
+          255
+        ]
+      },
+      {
+        "xy": [
+          27,
+          29
+        ],
+        "before": [
+          194,
+          167,
+          164,
+          255
+        ],
+        "after": [
+          43,
+          29,
+          25,
+          255
+        ]
+      },
+      {
+        "xy": [
+          18,
+          42
+        ],
+        "before": [
+          138,
+          124,
+          142,
+          255
+        ],
+        "after": [
+          43,
+          29,
+          25,
+          255
+        ]
+      },
+      {
+        "xy": [
+          26,
+          8
+        ],
+        "before": [
+          237,
+          219,
+          218,
+          255
+        ],
+        "after": [
+          28,
+          26,
+          33,
+          255
+        ]
+      },
+      {
+        "xy": [
+          14,
+          25
+        ],
+        "before": [
+          159,
+          138,
+          154,
+          255
+        ],
+        "after": [
+          28,
+          26,
+          33,
+          255
+        ]
+      },
+      {
+        "xy": [
+          17,
+          42
+        ],
+        "before": [
+          117,
+          95,
+          111,
+          255
+        ],
+        "after": [
+          28,
+          26,
+          33,
+          255
+        ]
+      },
+      {
+        "xy": [
+          27,
+          8
+        ],
+        "before": [
+          198,
+          183,
+          194,
+          255
+        ],
+        "after": [
+          28,
+          26,
+          33,
+          255
+        ]
+      },
+      {
+        "xy": [
+          14,
+          24
+        ],
+        "before": [
+          159,
+          138,
+          154,
+          255
+        ],
+        "after": [
+          28,
+          26,
+          33,
+          255
+        ]
+      },
+      {
+        "xy": [
+          28,
+          8
+        ],
+        "before": [
+          138,
+          124,
+          142,
+          255
+        ],
+        "after": [
+          28,
+          26,
+          33,
+          255
+        ]
+      }
+    ]
+  },
+  "palette": [
+    [
+      28,
+      26,
+      33
+    ],
+    [
+      29,
+      52,
+      101
+    ],
+    [
+      43,
+      29,
+      25
+    ],
+    [
+      45,
+      39,
+      49
+    ],
+    [
+      45,
+      53,
+      82
+    ],
+    [
+      47,
+      84,
+      154
+    ],
+    [
+      49,
+      34,
+      29
+    ],
+    [
+      63,
+      68,
+      99
+    ],
+    [
+      64,
+      43,
+      35
+    ],
+    [
+      68,
+      88,
+      133
+    ],
+    [
+      72,
+      56,
+      61
+    ],
+    [
+      77,
+      47,
+      36
+    ],
+    [
+      85,
+      55,
+      45
+    ],
+    [
+      92,
+      57,
+      42
+    ],
+    [
+      97,
+      78,
+      87
+    ],
+    [
+      101,
+      59,
+      39
+    ],
+    [
+      101,
+      67,
+      54
+    ],
+    [
+      101,
+      108,
+      146
+    ],
+    [
+      102,
+      88,
+      103
+    ],
+    [
+      113,
+      71,
+      50
+    ],
+    [
+      117,
+      95,
+      111
+    ],
+    [
+      121,
+      75,
+      48
+    ],
+    [
+      125,
+      89,
+      57
+    ],
+    [
+      130,
+      141,
+      171
+    ],
+    [
+      131,
+      78,
+      43
+    ],
+    [
+      138,
+      124,
+      142
+    ],
+    [
+      140,
+      90,
+      48
+    ],
+    [
+      142,
+      111,
+      101
+    ],
+    [
+      154,
+      95,
+      50
+    ],
+    [
+      159,
+      138,
+      154
+    ],
+    [
+      168,
+      144,
+      155
+    ],
+    [
+      177,
+      120,
+      70
+    ],
+    [
+      180,
+      158,
+      168
+    ],
+    [
+      194,
+      142,
+      99
+    ],
+    [
+      194,
+      167,
+      164
+    ],
+    [
+      198,
+      183,
+      194
+    ],
+    [
+      215,
+      191,
+      190
+    ],
+    [
+      216,
+      164,
+      119
+    ],
+    [
+      230,
+      209,
+      216
+    ],
+    [
+      231,
+      195,
+      172
+    ],
+    [
+      237,
+      208,
+      187
+    ],
+    [
+      237,
+      219,
+      218
+    ],
+    [
+      246,
+      226,
+      221
+    ],
+    [
+      248,
+      235,
+      230
+    ],
+    [
+      252,
+      222,
+      187
+    ],
+    [
+      254,
+      237,
+      223
+    ],
+    [
+      254,
+      247,
+      240
+    ]
+  ],
+  "qa": {
+    "file": "assets/characters/trainer/drafts/female-v4-sw-trial-02/trainer_f_sw_64x96.png",
+    "size": [
+      64,
+      96
+    ],
+    "canvas_allowed": true,
+    "transparent_background": true,
+    "hard_alpha_only": true,
+    "colour_count": 47,
+    "colour_count_ok": true,
+    "isolated_pixels": 0,
+    "bbox": [
+      14,
+      5,
+      51,
+      94
+    ],
+    "halo_specks": 0,
+    "touches_canvas_edge": false,
+    "pass_technical": true
+  },
+  "gap_candidates_without_labels": [
+    [
+      26,
+      64
+    ],
+    [
+      38,
+      65
+    ],
+    [
+      29,
+      84
+    ]
+  ],
+  "lossless_roundtrip": true,
+  "files": {
+    "trainer_f_sw_64x96.png": "23db39936548ce3d382e9fe084789f142d88aa405f8121af0bbd622e6b02e1d0",
+    "trainer_f_sw_64x96.webp": "d9b2d7f5391950eb110775413a848cb247789d3c3106d88663fee2b74faf9726"
+  },
+  "limits": [
+    "Scale normalization does not prove anatomical consistency.",
+    "Ponytail side and NW/NE alignment require owner review.",
+    "Seven existing directions remain unchanged references; their halo QA fails.",
+    "No modular layers or animations authorized before eight-direction approval."
+  ],
+  "visual_review": {
+    "verdict": "pending_owner_review_not_production_ready",
+    "observations": [
+      "Single coherent down-left candidate; right-side ribbon and ponytail drawn independently, no horizontal flip.",
+      "Head/torso width, face angle and leg length still need comparison against S/SE/W; fixed total height alone cannot lock anatomy.",
+      "Gap candidates (26,64), (38,65) are knee/short-edge highlights, (29,84) a boot highlight; retained for owner review.",
+      "Source NE has tail on screen-left unlike required screen-right; NW head/body alignment also needs review."
+    ],
+    "trials": {
+      "01": "rejected: narrow body and head",
+      "02": "best current candidate, still pending consistency review",
+      "03": "rejected: generator faced SE instead of SW"
+    }
+  },
+  "owner_feedback": [
+    "W/E show reversed near/far hair occlusion.",
+    "NE/SE attachment reads central rather than side-tied.",
+    "All direction and SW art acceptance stays open; stop expanding the set until hair geometry is consistent."
+  ]
+}

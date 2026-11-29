@@ -1,0 +1,448 @@
+{
+ "status": "ok",
+ "machine": {
+  "comfy_root": "",
+  "comfy_url": "http://127.0.0.1:8188",
+  "comfy_python": "<WORKSPACE>\\work\\sprite-venv\\Scripts\\python.exe",
+  "comfy_launch_args": [],
+  "gpu": {
+   "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+   "vram_gb": 8.0
+  },
+  "ram_gb": 64,
+  "tier": 8
+ },
+ "comfyui_found": false,
+ "comfyui_running": false,
+ "guide_for_this_tier": {
+  "summary": "Everything at standard (FLUX.2 Klein 4B fp8 + Z-Image int8). At most 2 takes; turnaround/animation max stays on Klein because the 20B edit model does not fit.",
+  "measured": false
+ },
+ "profiles": [
+  {
+   "profile": "animate_pixel",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "pixel_art_sprite_klein4b.safetensors",
+     "folder": "loras",
+     "size_gb": 0.33,
+     "role": "pixel-art sprite LoRA for FLUX.2 Klein 4B (Limbicnation, trained on CC0 data)"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    }
+   ]
+  },
+  {
+   "profile": "animation",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "pixel_art_sprite_klein4b.safetensors",
+     "folder": "loras",
+     "size_gb": 0.33,
+     "role": "pixel-art sprite LoRA for FLUX.2 Klein 4B (Limbicnation, trained on CC0 data)"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "character",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "icon",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "pixel_character",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "pixel_art_sprite_klein4b.safetensors",
+     "folder": "loras",
+     "size_gb": 0.33,
+     "role": "pixel-art sprite LoRA for FLUX.2 Klein 4B (Limbicnation, trained on CC0 data)"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    }
+   ]
+  },
+  {
+   "profile": "pixel_sprite",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "pixel_art_sprite_klein4b.safetensors",
+     "folder": "loras",
+     "size_gb": 0.33,
+     "role": "pixel-art sprite LoRA for FLUX.2 Klein 4B (Limbicnation, trained on CC0 data)"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "portrait",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "ae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "Z-Image VAE"
+    },
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "file": "z_image_turbo_int8_convrot.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 6.2,
+     "role": "detailed generator for portraits and the max presets (6B, 8 steps)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "sprite",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "tile",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "turnaround",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "pixel_art_sprite_klein4b.safetensors",
+     "folder": "loras",
+     "size_gb": 0.33,
+     "role": "pixel-art sprite LoRA for FLUX.2 Klein 4B (Limbicnation, trained on CC0 data)"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  },
+  {
+   "profile": "vfx",
+   "ready": false,
+   "fits_this_gpu": true,
+   "missing": [
+    {
+     "file": "birefnet.safetensors",
+     "folder": "background_removal",
+     "size_gb": 0.42,
+     "role": "background removal (BiRefNet)"
+    },
+    {
+     "file": "flux-2-klein-4b-fp8.safetensors",
+     "folder": "diffusion_models",
+     "size_gb": 4.07,
+     "role": "main generator and reference editor (4B, 4 steps)"
+    },
+    {
+     "file": "flux2-vae.safetensors",
+     "folder": "vae",
+     "size_gb": 0.34,
+     "role": "FLUX.2 VAE"
+    },
+    {
+     "file": "qwen_3_4b_fp8_mixed.safetensors",
+     "folder": "text_encoders",
+     "size_gb": 5.63,
+     "role": "text encoder for FLUX.2 Klein 4B and Z-Image Turbo (Qwen3 4B)"
+    },
+    {
+     "repo": "openai/clip-vit-base-patch32",
+     "folder": null,
+     "size_gb": 0.6,
+     "role": "CLIP: ranks takes by prompt match and frames by likeness to the character"
+    }
+   ]
+  }
+ ]
+}

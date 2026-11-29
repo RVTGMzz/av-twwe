@@ -1,4 +1,10 @@
 # AV-TWWE — Changelog
+## Checkpoint 024 — New-machine restoration and isolated sprite trials (2026-11-29)
+- Restored checkpoint 023 without changing existing Trainer production files. Node/Python/WebP/Codex ChatGPT login verified; local longpaths enabled. V3 112/112 master checks pass; existing 78 gap candidates remain.
+- Audited seven pinned sprite-tool repositories; experimentally installed Agent Sprite Forge and Sprite Gen in separate workspace environments. Selected upstream tests: Forge 29 pass, Sprite Gen 33 pass. Sprite Gen produced a real image using Codex ChatGPT login; no paid API used. ComfyUI hardware doctor ran, but models/runtime were not installed or benchmarked.
+- Checked immutable V4 source blobs from game-design: seven directions plus alternate SE, 47 colors, VP8L. All eight have inherited halo-check failures; no source sprites promoted. Added two technically passing SW experiments, prompts, QA, tool processing helper and research evidence.
+- Owner review identified W/E hair-occlusion reversal and NE/SE central-looking ponytail ties. Codex acknowledged its visual validation was premature. All art trials remain unaccepted; new generation paused for this checkpoint, no layers/animation. See docs/research/SPRITE-STUDIO-024.md.
+
 ## Checkpoint 023 — Handoff to ChatGPT for sprite work (2026-11-26)
 - Claude Code pauses sprite creation; HANDOFF now starts with a START HERE section for the next agent (female redraw brief, references, rules, delivery, QA).
 

@@ -1,0 +1,181 @@
+{
+ "note": "Technical checks only. Visual/art approval is the owner's decision and is never implied by PASS.",
+ "results": [
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_e_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 0,
+   "bbox": [
+    6,
+    5,
+    46,
+    94
+   ],
+   "halo_specks": 1,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  },
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_n_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 0,
+   "bbox": [
+    16,
+    4,
+    58,
+    94
+   ],
+   "halo_specks": 1,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  },
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_ne_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 0,
+   "bbox": [
+    7,
+    4,
+    46,
+    94
+   ],
+   "halo_specks": 3,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  },
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_nw_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 0,
+   "bbox": [
+    16,
+    6,
+    50,
+    94
+   ],
+   "halo_specks": 5,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  },
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_s_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 0,
+   "bbox": [
+    7,
+    5,
+    49,
+    94
+   ],
+   "halo_specks": 7,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  },
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_se_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 0,
+   "bbox": [
+    3,
+    3,
+    47,
+    94
+   ],
+   "halo_specks": 5,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  },
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_se_alt_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 0,
+   "bbox": [
+    3,
+    4,
+    47,
+    94
+   ],
+   "halo_specks": 3,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  },
+  {
+   "file": "assets/characters/trainer/drafts/female-v4/trainer_f_w_64x96.webp",
+   "size": [
+    64,
+    96
+   ],
+   "canvas_allowed": true,
+   "transparent_background": true,
+   "hard_alpha_only": true,
+   "colour_count": 47,
+   "colour_count_ok": true,
+   "isolated_pixels": 1,
+   "bbox": [
+    21,
+    7,
+    61,
+    94
+   ],
+   "halo_specks": 5,
+   "touches_canvas_edge": false,
+   "pass_technical": false
+  }
+ ]
+}

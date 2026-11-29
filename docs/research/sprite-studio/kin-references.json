@@ -1,0 +1,16 @@
+[
+  {
+    "path": "assets/concepts/starter-duo-concept-02.webp",
+    "bytes": 393312,
+    "sha256": "c0dc0159fd60fff480fc86eee746bb7c0df3d9baac8fbcf4383702cdd266c5d3",
+    "source_ref": "2616ca46088158335e1f66c9dfeddd3e1d83368c",
+    "review_status": "appearance_approved_by_owner_not_production_sprite"
+  },
+  {
+    "path": "assets/concepts/kin-atlas-concept-01.webp",
+    "bytes": 432674,
+    "sha256": "c9bba30859611ccd7c892e99efc60f73294232c525a4badf34636dcdc5770740",
+    "source_ref": "2616ca46088158335e1f66c9dfeddd3e1d83368c",
+    "review_status": "appearance_approved_by_owner_not_production_sprite"
+  }
+]

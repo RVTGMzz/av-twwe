@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "AV-TWWE",
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "policy": "Repo paths are intended unless storage_status is in_repo; concept is not production.",
   "assets": [
     {
@@ -158,6 +158,41 @@
       "metadata": "assets/characters/trainer/metadata/trainer_v3_anim_walk.json",
       "task": "ART-003-G04",
       "notes": "6-frame walk, 8 directions, both genders, visible-pixel layers from corrected walk labels (assets/characters/trainer/labels/walk/); 96/96 pixel-exact, 96/96 TECH-PASS halo 0; flicker cleanup 111 px. Interior gap cleanup recoloured 120 pixels and preserved byte equality of all 16 f0 pairs. Covered-area (*_full) layers per walk frame not done yet."
+    },
+    {
+      "id": "trainer.female.v4.source",
+      "path": "assets/characters/trainer/drafts/female-v4/",
+      "storage_status": "on_feature_game_design_only",
+      "source_ref": "2616ca46088158335e1f66c9dfeddd3e1d83368c",
+      "review_status": "appearance_approved_direction_and_qa_pending",
+      "notes": "8 VP8L references, seven directions plus SE alternate. All inherited halo QA failures archived; no source edits or production import."
+    },
+    {
+      "id": "trainer.female.v4.sw.spritegen.trial",
+      "path": "assets/characters/trainer/drafts/female-v4-sw-spritegen/",
+      "storage_status": "in_repo",
+      "review_status": "not_accepted_hair_geometry_review_required",
+      "format": "png_and_webp_lossless",
+      "dimensions": [
+        64,
+        96
+      ],
+      "pivot": [
+        32,
+        94
+      ],
+      "notes": "Real Sprite Gen/Codex ChatGPT-login image generation. Locked 47-color source palette; qa.json and previews. Art proportion consistency remains under review; no animation/layers."
+    },
+    {
+      "id": "trainer.female.v4.sw.host.trial02",
+      "path": "assets/characters/trainer/drafts/female-v4-sw-trial-02/",
+      "storage_status": "in_repo",
+      "review_status": "not_accepted_hair_geometry_review_required",
+      "format": "png_and_webp_lossless",
+      "dimensions": [
+        64,
+        96
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "agent-sprite-forge": {
+    "url": "https://github.com/0x0funky/agent-sprite-forge.git",
+    "commit": "25203d03900b46b444bdd72a75768c33d1895ad6"
+  },
+  "comfyui-text-to-sprite-mcp": {
+    "url": "https://github.com/Noamcelermajer/comfyui-text-to-sprite-mcp.git",
+    "commit": "3a398aa2da4fde1982061c9d9b5b5ac1aaf799e2"
+  },
+  "pixel-studio": {
+    "url": "https://github.com/alanfrigo/pixel-studio.git",
+    "commit": "cd5a9ca4e07669ab8090c396f50ce6d1d9761a95"
+  },
+  "PixelDoll": {
+    "url": "https://github.com/Shilo/PixelDoll.git",
+    "commit": "0a216a9e7753d2536aea55aeed582d8398148f73"
+  },
+  "pixellab-pip": {
+    "url": "https://github.com/Shilo/pixellab-pip.git",
+    "commit": "6b6858dc95a7d1b561ebdd3c92c5b2ea4ce047d4"
+  },
+  "puretty-sprites": {
+    "url": "https://github.com/Lowkey333/puretty-sprites.git",
+    "commit": "5057f8103161e98a3f4627ec68e49b708379f40c"
+  },
+  "sprite-gen": {
+    "url": "https://github.com/aldegad/sprite-gen.git",
+    "commit": "7cef2bf356665e320855a95bbef12836202623c1"
+  }
+}
