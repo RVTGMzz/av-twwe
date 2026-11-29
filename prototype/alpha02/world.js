@@ -1,0 +1,28 @@
+(function(root){'use strict';
+// Prototype tiles and map IDs are deliberately independent of artwork.
+const definitions={
+ village:{id:'village',name:'Làng Frontier',w:32,h:24,entry:{x:6.5,y:7.5,dir:'s'},buildings:[{id:'kinwell',x:1,y:1,w:5,h:3},{id:'mart',x:1,y:7,w:5,h:3}],walls:[{x:13,y:2,w:2,h:4},{x:19,y:12,w:4,h:2},{x:7,y:17,w:3,h:2}],water:[{x:21,y:1,w:8,h:4},{x:22,y:18,w:7,h:4}],roads:[{x:1,y:4,w:7,h:2},{x:2,y:4,w:3,h:9},{x:5,y:6,w:27,h:3},{x:7,y:8,w:2,h:9}],services:[{id:'heal',name:'Kinwell',x:3.5,y:5.5},{id:'buy',name:'Aevin Mart',x:3.5,y:10.5}],npcs:[{id:'guide',name:'Lio',x:8.5,y:5.5,text:'Chào mừng đến Frontier! Chọn Kin hoang dã để Lock, rồi ra lệnh Attack. Hãy đến đồng cỏ phía đông.'},{id:'keeper',name:'Mira',x:8.5,y:12.5,text:'Kinwell hồi phục cả đội miễn phí. Nếu Kin ngất, hãy quay về làng.'}],gates:[{id:'east_gate',name:'Đồng cỏ Frontier',x:30.5,y:7.5,to:'meadow',arrival:{x:4.5,y:7.5,dir:'e'}}],spawns:[]},
+ meadow:{id:'meadow',name:'Đồng cỏ Frontier',w:48,h:30,entry:{x:4.5,y:7.5,dir:'e'},buildings:[],walls:[{x:11,y:2,w:2,h:2},{x:15,y:12,w:4,h:2},{x:22,y:2,w:3,h:3},{x:29,y:11,w:4,h:5},{x:37,y:20,w:3,h:4}],water:[{x:15,y:18,w:12,h:7},{x:39,y:2,w:7,h:6}],roads:[{x:0,y:6,w:16,h:3},{x:16,y:7,w:13,h:2},{x:27,y:7,w:2,h:11}],services:[],npcs:[{id:'scout',name:'Aren',x:7.5,y:5.5,text:'Kin hoang dã sẽ phản công sau khi bị đánh. Khi chúng KO, đến gần và dùng Bond trước khi hết thời gian.'}],gates:[{id:'west_gate',name:'Về làng Frontier',x:1.5,y:7.5,to:'village',arrival:{x:27.5,y:7.5,dir:'w'}}],spawns:[{id:'wild-1',species:'kin_0003',x:12.7,y:7},{id:'wild-2',species:'kin_0004',x:19.2,y:6.6},{id:'wild-3',species:'kin_0003',x:21.5,y:11.1}]}
+};
+function build(d){const tiles=Array.from({length:d.h},()=>Array(d.w).fill('grass'));function paint(rs,t){for(const r of rs)for(let y=r.y;y<r.y+r.h;y++)for(let x=r.x;x<r.x+r.w;x++)tiles[y][x]=t;}paint(d.roads,'path');paint(d.water,'water');paint(d.walls,'rock');paint(d.buildings,'building');return {...d,tiles};}
+const maps=Object.fromEntries(Object.entries(definitions).map(([id,d])=>[id,build(d)]));
+const ids=Object.values(maps).flatMap(m=>m.spawns.map(s=>s.id));
+const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+function map(id){if(!Object.hasOwn(maps,id))throw Error('unknown scene');return maps[id];}
+function valid(m,p){if(!Number.isFinite(p?.x)||!Number.isFinite(p?.y)||p.x<.4||p.y<.4||p.x>m.w-.4||p.y>m.h-.4)return false;for(const dx of [-.26,.26])for(const dy of [-.26,.26])if(!['grass','path'].includes(m.tiles[Math.floor(p.y+dy)]?.[Math.floor(p.x+dx)]))return false;return true;}
+function los(m,a,b){if(!valid(m,a)||!valid(m,b))return false;const n=Math.max(1,Math.ceil(dist(a,b)*12));for(let i=1;i<n;i++){const f=i/n;if(!valid(m,{x:a.x+(b.x-a.x)*f,y:a.y+(b.y-a.y)*f}))return false;}return true;}
+function nearest(m,p){if(valid(m,p))return {x:p.x,y:p.y};let best=null,bd=Infinity;for(let y=0;y<m.h;y++)for(let x=0;x<m.w;x++){const c={x:x+.5,y:y+.5},d=dist(c,p);if(d<bd&&valid(m,c)){best=c;bd=d;}}return best??{...m.entry};}
+// Tile-centre BFS, four-neighbour only. Check every connecting segment for clearance.
+function route(m,from,to){if(!valid(m,from)||!valid(m,to))return null;if(los(m,from,to))return [{x:to.x,y:to.y}];const index=p=>Math.floor(p.y)*m.w+Math.floor(p.x),point=i=>({x:i%m.w+.5,y:Math.floor(i/m.w)+.5});const start=index(from),end=index(to);if(!los(m,from,point(start))||!los(m,point(end),to))return null;const prev=new Int32Array(m.w*m.h).fill(-1),q=[start];prev[start]=start;for(let k=0;k<q.length;k++){const i=q[k];if(i===end)break;const p=point(i);for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){const x=Math.floor(p.x)+dx,y=Math.floor(p.y)+dy;if(x<0||y<0||x>=m.w||y>=m.h)continue;const j=y*m.w+x;if(prev[j]!==-1||!los(m,p,point(j)))continue;prev[j]=i;q.push(j);}}
+ if(prev[end]===-1)return null;let path=[{x:to.x,y:to.y}];for(let i=end;;i=prev[i]){path.unshift(point(i));if(i===start)break;} // Smooth only where the full segment is clear.
+ const smooth=[];let at=from;while(path.length){let i=path.length-1;while(i>0&&!los(m,at,path[i]))i--;at=path[i];smooth.push(at);path=path.slice(i+1);}return smooth;}
+function travel(m,p,to,speed,dt){let left=Math.min(dist(p,to),speed*dt);while(left>1e-6){const d=dist(p,to);if(d<1e-6)break;const step=Math.min(left,d,.15),dx=(to.x-p.x)/d*step,dy=(to.y-p.y)/d*step;if(valid(m,{x:p.x+dx,y:p.y}))p.x+=dx;if(valid(m,{x:p.x,y:p.y+dy}))p.y+=dy;left-=step;}}
+const routes=new WeakMap();
+function steer(m,p,to,speed,dt){if(!valid(m,to))return false;if(los(m,p,to)){routes.delete(p);travel(m,p,to,speed,dt);return true;}let r=routes.get(p);if(!r||r.scene!==m.id||dist(r.to,to)>.55||!r.points.length||!los(m,p,r.points[0])){const points=route(m,p,to);r={scene:m.id,to:{...to},points:points??[]};routes.set(p,r);if(!points)return false;}while(r.points.length&&dist(p,r.points[0])<.06)r.points.shift();if(!r.points.length)return false;travel(m,p,r.points[0],speed,dt);return true;}
+function camera(m,p,vw=28,vh=16){return {x:clamp(p.x-vw/2,0,Math.max(0,m.w-vw)),y:clamp(p.y-vh/2,0,Math.max(0,m.h-vh)),w:vw,h:vh};}
+function screenToWorld(cam,rect,px,py){return {x:cam.x+(px-rect.left)/rect.width*cam.w,y:cam.y+(py-rect.top)/rect.height*cam.h};}
+function interactables(m){return [...m.services.map(s=>({...s,kind:'service'})),...m.npcs.map(n=>({...n,kind:'npc'})),...m.gates.map(g=>({...g,kind:'gate'}))];}
+function nearby(m,p,max=2){return interactables(m).map(o=>({...o,distance:dist(p,o)})).filter(o=>o.distance<=max&&los(m,p,o)).sort((a,b)=>a.distance-b.distance);}
+root.AevoriaWorld={maps,ids,map,valid,los,nearest,route,travel,steer,camera,screenToWorld,interactables,nearby,dist};
+})(globalThis);

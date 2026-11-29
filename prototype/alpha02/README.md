@@ -1,0 +1,25 @@
+# Aevoria — Alpha 02 | World System
+
+CP009 — 2026-11-30. Gameplay-first continuation of CP008. Alpha 01 is preserved in `prototype/alpha01`; this version lives in `prototype/alpha02`. No production art or public release implied.
+
+## Run offline
+Extract the ZIP and open `index.html` in a modern browser. If local-file save is unavailable, run `python -m http.server 8080 --bind 127.0.0.1` from this folder and open `http://127.0.0.1:8080/`. No backend, account, CDN, package installation, paid service, or Internet dependency. For save migration, use the same browser and origin (scheme/host/port) as Alpha 01; file-URL storage can be isolated by folder/browser. Do not delete the old save. The Alpha 02 save is a new key, so Alpha 01 remains untouched. No import/export UI yet.
+
+## Play
+Choose Moffi or Peepi. Move via WASD, arrows, virtual joystick, or tap ground to route around obstacles. Approach NPCs, shops, or gates; use E or the contextual interaction button. Clicking a nearby interaction marker also works; clicking a far marker routes toward it, then interact when close. Start at Frontier village, talk to Lio, head east along the path, enter the meadow. Tap a living wild Kin to lock; press Attack/Space to order repeated basic attacks only at the selected target. You must be within 8 tiles of the target. Skills 1–3 are manual. Recall/R cancels orders. Move Kin and tap ground to send it to a position. Bond/B requires an eligible KO within 2 tiles, clear path, Aevin and roster space; prototype success is guaranteed when eligible. Return west to the village, heal at Kinwell, buy Aevin at Mart for 5 coins. Pause freezes simulation. Save/automatic saves are local.
+
+## Changes
+- Separate 32x24 village and 48x30 meadow, tile-based walkability (grass/path vs. water/rock/building), 28x16 viewport camera, pointer-to-world mapping, viewport tile culling, simple actor depth ordering.
+- Tile-centre BFS with validated segments, line-of-sight smoothing, ground-tap routes, manual override, routed Kin follow/chase/move, collision and LOS checks. Route cache for Kin/wild AI; no navmesh or production performance profiling.
+- Three NPCs with short Vietnamese dialogue (Lio, Mira, Aren); names/dialogue are temporary. Kinwell/Mart are village-only services; explicit bidirectional gate, blocked during active nearby combat or committed cast/swap. Clears targeting/orders on transition. Offscreen combat does not run. Each scene retains its wild state in memory; captured IDs persist across maps and saves.
+- Existing combat formulas, kit data, stable Kin IDs, roster, reward, KO/Bond, heal/shop retained. Small additions: attack leash feedback, Bond requires unobstructed proximity, scene-gated services, manual movement cancels path. Existing starter balancing remains provisional. Enemy AI, generic wild Kin skills, trainer damageability and capture chance remain prototype-level.
+- Save v2: scene ID, location, roster/HP/XP/level, active ID, captured IDs across both maps, coins, Aevin. Same v1 save is validated and migrated (old x<10 maps to village, otherwise meadow; invalid new location is moved to nearest walkable tile). New key `aevoria.alpha02.v2`, last-valid backup. Old key `aevoria.alpha01.v1` and backup never overwritten. Noncaptured encounters and combat/cooldown state still reset on reload; no anti-exploit transaction guarantees. No cross-device synchronization.
+
+## QA and known limits
+- Alpha 01 baseline: `node test.cjs` in alpha01, 75 checks passed again before changes.
+- Alpha 02: `node test.cjs` — 240 assertions, both starter paths, path around obstacles, boundary/LOS, camera mapping, NPC distance, gate combat restrictions, scene persistence, heal/buy, save round-trip, invalid saves, v1 migration without overwriting legacy key, backup recovery.
+- `node test-ui.cjs` — 18 smoke assertions using DOM/Canvas doubles (not a browser), starter/HUD, contextual interaction, scene transition, pointer/attack/recall, pause/save. JS syntax checks on all source/test files. No real browser or device playtest in this checkpoint; mobile layout/actual drawing and frame performance need on-device verification.
+- Same CP008 temporary art: seven V4 directions (SW uses S), four cropped Kin portrait markers, procedural terrain and NPC stand-ins. No new sprite generation or approval. Map sizes, geometry, NPC names, dialogue and migration mapping are prototype decisions, adjustable. No world clock/weather, schedules, storage, mastery/ascension, story quests, audio, production animation, native builds or deployment.
+
+## Next — CP010
+First playtest both PC and mobile landscape; fix observed UI/controls and performance. Add continuous day/night clock with manual adjustment and pause offline, spawn conditions and NPC schedules; preserve current map/scene and save contracts. CP011 then Sanctuary/Kinwell storage, roster and progression. Do not block development on sprite quality. Keep art changes independent and record asset provenance. No main merge without owner approval.
