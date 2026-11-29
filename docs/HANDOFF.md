@@ -1,5 +1,62 @@
 # AV-TWWE — Current handoff
-Checkpoint 023 | 2026-11-26 | Pre-production | Branch **feature/modular-trainer** (newest work is here, NOT on main; nothing merged)
+Checkpoint 024 | 2026-11-29 | Pre-production | Research branch **feature/sprite-studio**.
+Technical baseline **feature/modular-trainer** remains at `0dcc983`; no branch merge.
+
+## START HERE — checkpoint 024 takes precedence over historical notes below
+
+- Last implementation commit: **2017797** (restoration, source audit, experimental
+  tooling, two unaccepted SW art trials and processing/QA helper).
+- Read `docs/research/SPRITE-STUDIO-024.md`, D022, current registry and archived
+  prompts under `docs/agent-prompts/sprite-studio/`. Upstreams are pinned in
+  `docs/research/sprite-studio/upstream-lock.json`.
+- **Art gate remains open.** Owner flagged W/E near/far ponytail visibility reversed
+  and NE/SE looking centrally tied. Codex acknowledged its visual approval was
+  premature. SW trials are unaccepted experiments even though technical checks
+  pass. Do not promote them or imply eight-direction completion. Generation paused
+  at this checkpoint; a W-only request already in flight completed but is not
+  promoted. Do not generate E or more directions before coherent hair geometry QA.
+- Next art action: establish the right-side tie's attachment and occlusion through
+  S/SW/W/NW/N/NE/E/SE from the approved appearance, then use a dedicated image tool
+  or artist for targeted corrections. Simply swapping W/E sprites breaks facing;
+  mirroring flips asymmetric anatomy. Owner must approve all eight before layers
+  or animation. No source edits or new production animation were made.
+- Immutable V4 references: game-design commit
+  `2616ca46088158335e1f66c9dfeddd3e1d83368c`, folder
+  `assets/characters/trainer/drafts/female-v4/`. Eight VP8L files, seven views + SE
+  alternate, no SW, common 47-color palette, 64x96/pivot32,94/feet93. All eight fail
+  current halo QA, some have isolated samples. Kept on source branch and ignored
+  local reference scratch, not re-committed here. Full failure report is archived
+  alongside the host SW experiment. Do not ask owner to re-upload GitHub assets.
+- Archived SW experiments (not approved):
+  `assets/characters/trainer/drafts/female-v4-sw-spritegen/` and
+  `female-v4-sw-trial-02/`. PNG + lossless WebP, qa.json, 1x/4x previews. Both pass
+  check_master; gap-detector candidates are disclosed and reviewed as highlights.
+  Technical scale/palette locks do not prove unchanged anatomical proportions.
+- Machine: Node24.22.1, Python3.12.4, WebP supported, local longpaths enabled,
+  Codex0.171.0-alpha.13.2 ChatGPT login. RTX4070 Laptop 8188MiB / RAM64GB.
+  Two isolated venvs under this machine's workspace work/; not Git content.
+  Forge uses Pillow12.3; Sprite Gen requires Pillow13 and stays isolated. Set
+  PYTHONUTF8=1. Locks and reproduction notes are in the research folder.
+- Actual tests: existing V3 **112/112 TECH-PASS**, halo0; existing gap scan **78
+  candidates / exit1**, same as old handoff. Aspect test156+858 passes. verify-full
+  returned0 problems but rewrites outputs; its fresh-clone generated differences
+  were discarded, and all existing production Trainer files were then verified
+  unchanged against the baseline. Selected Forge tests29 pass; Sprite Gen workflow
+  tests33 pass. No full upstream suite or game runtime test is claimed.
+- Actual generation: Sprite Gen through Codex ChatGPT login produced an image;
+  dedicated host image_gen also worked. No paid API/service registration. Tools
+  alone do not guarantee coherent sprite art. Forge pixel-look output61x126 was
+  incompatible with V4 as-is. ComfyUI doctor detected tier8 but ComfyUI/models are
+  absent, generation/performance **unverified**. ffmpeg/img2webp not on PATH.
+- Kin concept blobs verified on game-design: starter-duo-concept-02.webp and
+  kin-atlas-concept-01.webp. Hashes archived; no production conversion started.
+- Local raw generations, research clones and build scratch are intentionally out
+  of Git. No credentials committed. Existing male/female V3 assets, layer atlases,
+  metadata and viewer are unchanged. No main merge, force push or destructive reset.
+
+## Historical checkpoint 023 handoff (preserved; not the current task status)
+
+Checkpoint 023 | 2026-11-26 | Branch **feature/modular-trainer**.
 
 ## START HERE — next agent (ChatGPT / GPT cloud), sprite work
 Owner decision 2026-11-26: Claude Code pauses sprite creation. ChatGPT (cloud) continues the **female trainer redraw**; Claude Code/Codex do not draw art (D021).
