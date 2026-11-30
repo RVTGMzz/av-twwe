@@ -1,0 +1,5 @@
+# Alpha 14 QA checkpoint
+
+Automated JavaScript simulation: 14 suites passed in the connector-side harness (assert and DOM/Canvas shims, not Node process execution or actual browser/device). Expedition suite 70 assertions; UI smoke includes bag crafting, tier and Alpha capture. Prior v11 migration fixtures updated for v12. 24,000 randomized gameplay ticks and 480 save round trips passed.
+
+Device checklist (pending): complete Chronicle, confirm Alpha/boss markers and visibility; verify both boss phases and telegraph dodge, capture after KO with each tier, craft and gather in a real browser; check narrow mobile UI and touch controls; reload during cooldown and verify bag/Alpha ownership; verify normal wild and Padpire unchanged. Boss and Alpha portraits are temporary. Aevin Plus, material names and balance provisional; Warden Core has no recipe yet.
