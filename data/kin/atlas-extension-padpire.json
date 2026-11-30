@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "base": "data/kin/atlas-v1.json",
+  "status": "owner_approved_species_and_lv32_rarity; prototype_balance",
+  "species": [
+    {
+      "id": "kin_0025",
+      "label": "Padpire",
+      "origin": "objectborn",
+      "aspects": [
+        "tide",
+        "veil"
+      ],
+      "rarity": "rare",
+      "role": "tank",
+      "phase": "early_rare",
+      "habitat": "riverbank",
+      "condition": "rare_night",
+      "visual_brief": "Clean white sanitary pad creature without wings, tiny limbs, pink accents and small vampire fangs. Maxipire has the actual side wings of a winged sanitary pad and a regal vampire silhouette. No gore.",
+      "signature_concept": "Heavy Flow",
+      "role_tradeoff": "Sustains itself through drain and shield; modest burst and single-target drain cap. No extra mature budget.",
+      "forms": [
+        {
+          "id": "kin_0025_f1",
+          "label": "Padpire",
+          "stage": 1,
+          "ascension_level": null
+        },
+        {
+          "id": "kin_0025_f2",
+          "label": "Maxipire",
+          "stage": 2,
+          "ascension_level": 32
+        }
+      ],
+      "skill_ids": [
+        "kin_0025_basic",
+        "kin_0025_flow",
+        "kin_0025_lock",
+        "kin_0025_press"
+      ],
+      "traits": [
+        {
+          "id": "super_absorb",
+          "label": "Super Absorb",
+          "drain_multiplier": 1.25
+        },
+        {
+          "id": "leak_proof",
+          "label": "Leak Proof",
+          "overheal_to_shield": 0.5,
+          "shield_cap_hp": 0.25,
+          "shield_seconds": 5
+        },
+        {
+          "id": "last_protection",
+          "label": "Last Protection",
+          "threshold_hp": 0.25,
+          "shield_hp": 0.3,
+          "shield_seconds": 5,
+          "cooldown_s": 60
+        }
+      ],
+      "encounter": {
+        "id": "rare-padpire-1",
+        "chance_per_roll": 0.03,
+        "eligible_simulation_seconds_between_rolls": 90,
+        "base_bond": 0.35,
+        "first_recruit_guarantee": false,
+        "renewable": true
+      },
+      "art_status": "temporary_concept_crops",
+      "name_status": "provisional"
+    }
+  ],
+  "overrides": [
+    {
+      "id": "kin_0006",
+      "label": "Crumbula",
+      "role_tradeoff": "Melee burst fighter; marks enemies, detonates marks. No drain. Original vampire-toast appearance and Veil/Uncommon identity retained.",
+      "skill_ids": [
+        "kin_0006_basic",
+        "kin_0006_bite",
+        "kin_0006_pounce",
+        "kin_0006_crust"
+      ]
+    }
+  ],
+  "notes": [
+    "Additive extension: do not renumber kin_0001 through kin_0024. Base atlas and baseline balance tests remain unchanged; use this extension in newer runtime content.",
+    "Maxipire unlock at Lv32, Rare and two forms; no rarity damage multiplier or higher mature stat budget. Heavy Flow ratio is form-specific; normal play uses one trait per acquired instance.",
+    "Image board contains obsolete Lv20/Uncommon labels and Cakemaw proposal; this data supersedes those annotations. The existing Crumbula is not replaced by Cakemaw."
+  ]
+}
