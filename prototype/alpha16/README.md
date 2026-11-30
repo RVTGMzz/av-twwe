@@ -1,0 +1,12 @@
+# Aevoria — Alpha 16 · Kin Family (prototype)
+
+Based on Alpha 15; previous builds preserved. Open index.html locally. All previous combat, expedition, equipment, gear crafting, Padpire, and Sanctuary content retained.
+
+## Kin breeding (NOT egg hatching)
+At Kinwell select two different non-active, healthy, opposite-sex generation-1 Kin of the same base species (forms may differ). Each Kin has one breeding opportunity at Lv30 and one at Lv50; the pair uses a common unused milestone. One job at a time, 300 seconds of simulated play. Parents are retained but locked from deployment, storage transfers, form and gear changes until offspring are claimed. Time-of-day skip, pause and reload do not advance the timer. Offspring are determined when registering with saved RNG state and never rerolled on loading. Receive 1–3 Lv1 generation-2 Kin directly; no eggs. Distribution is exactly 7899/8000 single, 100/8000 twins, 1/8000 triplets. Neither parents nor items influence litter size. Generation 2 cannot breed. Claim all offspring atomically, filling roster then Sanctuary; if not enough space, the complete litter remains available. No fees or fertility boosters in this prototype.
+
+Each Kin has a stable sex, potential 60–100, nature, trait and Shiny flag. Offspring independently roll sex/nature/shiny; potential centered on parent mean plus uniform -10..10, clamped 60–100; 50% chance to inherit a randomly selected parent's trait, otherwise random valid trait. Padpire/Maxipire retain their three existing functional traits and native drain caps. Generic nature, potential and talent are displayed metadata only in this iteration, not stat changes. Shiny is the sole cosmetic variant (no multi-grade mutations), 1/512 prototype rate, marked ★ in UI, no power advantage and no dedicated color sprites yet. Generation-1 profiles are derived from saved seed + permanent ID; wild Shiny preview/encounter visuals deferred. Alpha, rarity, potential, generation and Shiny independent; offspring do not inherit Alpha provenance. Achievements count first breeding, twins, triplets and Shiny offspring.
+
+Save v14 stores deterministic genetics, milestone use, immutable pending offspring, timer, counters and all v13 gear/expedition data. Older save keys untouched. Run node test-all.cjs; real browser/device QA pending.
+
+Future egg discovery and incubation is a separate system, never a byproduct of breeding; see DESIGN-KIN-FAMILY.md. All newly chosen names, rates (except approved litter distribution), trait inheritance, timing and UI are provisional.
