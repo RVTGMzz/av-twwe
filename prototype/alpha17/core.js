@@ -152,7 +152,7 @@ function deposit(g,id){if(!canManage(g))return say(g,'Quản lý Kin tại Kinwe
 function withdraw(g,id){if(!canManage(g))return say(g,'Quản lý Kin tại Kinwell, ngoài giao tranh.');const i=g.sanctuary.findIndex(k=>k.id===id);if(i<0||familyLocked(g,id)||g.roster.length>=R.roster_max)return say(g,'Đội đã đầy hoặc Kin không tồn tại.');const k=g.sanctuary.splice(i,1)[0];g.roster.push(k);g.message='Đã rút '+P.label(k)+' về đội.';return true;}
 function selectForm(g,id,form){if(!canManage(g))return say(g,'Đổi hình thái tại Kinwell, ngoài giao tranh.');const k=[...g.roster,...g.sanctuary].find(z=>z.id===id);if(!k||familyLocked(g,id)||!P.forms(k.species).some(f=>f.id===form&&f.level<=k.level))return say(g,'Hình thái chưa được mở khóa.');k.form=form;g.message='Đã chọn hình thái '+P.label(k)+'.';return true;}
 function heal(g){if(!canManage(g))return say(g,'Đến Kinwell và thoát giao tranh trước.');for(const k of g.roster)k.hp=ownedStats(k).hp;recall(g);g.message='Kinwell đã hồi phục đội.';Q.healed(g);return true;}
-function renew(g){for(const ws of Object.values(g.worlds))for(const z of ws){if(z.renewable&&z.captured&&z.respawnAt<=g.t){const original=Object.values(WLD.maps).flatMap(m=>m.spawns).find(s=>s.id===z.id);Object.assign(z,original,{hp:stats(z.species).hp,aggro:false,ready:g.t,slowUntil:0,slow:0,silenceUntil:0,ccImmuneUntil:0,cast:null,koUntil:0,captured:false,respawnAt:0,markOwner:null,markCount:0,markUntil:0});nextChroma(g,z);resetWildCombat(z);}}}
+function renew(g){for(const ws of Object.values(g.worlds))for(const z of ws){if(z.renewable&&z.captured&&z.respawnAt<=g.t){const original=Object.values(WLD.maps).flatMap(m=>m.spawns).find(s=>s.id===z.id);Object.assign(z,original,{hp:stats(z.species).hp,aggro:false,ready:g.t,slowUntil:0,slow:0,silenceUntil:0,ccImmuneUntil:0,cast:null,koUntil:0,captured:false,respawnAt:0,markOwner:null,markCount:0,markUntil:0});if(!z.rare)nextChroma(g,z);resetWildCombat(z);}}}
 function buy(g){if(g.paused||fighting(g)||g.aevin>=99999||g.scene!=='village'||!los(g,g.player,MART)||distance(g.player,MART)>2||g.coins<5)return say(g,'Đến Aevin Mart với 5 xu.');g.coins-=5;g.aevin++;g.message='Đã mua 1 Aevin.';return true;}
 
  // Alpha 13: telegraphs and role-based wild behavior. All times are simulation seconds.
@@ -180,7 +180,7 @@ function resetWildCombat(w){Object.assign(w,{intent:null,aiTurns:0,stagger:0,sta
 function addStagger(g,w,k){
  if(!w.hp||g.t<(w.staggerImmuneUntil??0))return;
  w.stagger=Math.min(100,(w.stagger??0)+(k.slot==='basic'?8:22)+(hasGear(g,active(g),'fracture_fang')?(k.slot==='basic'?4:8):0));
- if(w.stagger===100){w.stagger=0;w.staggerUntil=g.t+2;w.staggerImmuneUntil=g.t+7;w.cast=null;w.intent=null;w.ready=Math.max(w.ready,w.staggerUntil+.35);g.message=wildLabel(w)+' bị Stagger! Có 2 giây để phản công.';}
+ if(w.stagger===100){w.stagger=0;w.staggerUntil=g.t+2;w.staggerImmuneUntil=g.t+7;w.cast=null;w.intent=null;w.ready=Math.max(w.ready,w.staggerUntil+.35);g.message=wildLabel(w,g)+' bị Stagger! Có 2 giây để phản công.';}
 }
 function prepareWild(g,w,p){
  const center=p.center==='self'?w:g.kin;
