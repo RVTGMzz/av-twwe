@@ -7,7 +7,7 @@
 - Achievements: Gia đình nhỏ, Niềm vui nhân đôi, Phép màu Aevoria, Đứa con của ánh sao.
 
 ## Implemented Alpha 16 prototype choices
-- Kinwell UI nursery, one job 300 active simulation seconds, no fee, locked parents until claim; all-or-nothing claim. No reroll after normal reload. Stable per-Kin genotype, basic parent-mean potential inheritance, 50% parental trait selection, 1/512 Shiny placeholder. Generic nature/talent/potential metadata only, rare traits retain combat effects. Shiny star label until dedicated palettes/sprites. No dedicated egg feature in Alpha 16.
+- Kinwell UI nursery, one job 300 active simulation seconds, no fee, locked parents until claim; reserve three places until claim (capture cannot consume those places); all-or-nothing claim. No reroll after normal reload. Stable per-Kin genotype, basic parent-mean potential inheritance, 50% parental trait selection, 1/512 Shiny placeholder. Generic nature/talent/potential metadata only, rare traits retain combat effects. Shiny star label until dedicated palettes/sprites. No dedicated egg feature in Alpha 16.
 
 ## Next iterations — NOT implemented
 - Alpha 17: polish real Shiny palettes and encounter indication, optional balanced training-rate/potential and nature/trait effects without raising stat ceiling. No mutation ranks.
