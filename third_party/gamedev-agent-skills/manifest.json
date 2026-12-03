@@ -1,0 +1,402 @@
+{
+  "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "revision": "93d39af1870675611f2542b4aa417cd42b2314a0",
+  "license": "Apache-2.0",
+  "skills": [
+    "ai-behavior-trees-utility-ai",
+    "audio-design",
+    "create-game-assets",
+    "dialogue-systems",
+    "game-ai",
+    "game-docs",
+    "game-feel",
+    "game-ui-ux",
+    "input-systems",
+    "level-design",
+    "performance-optimization",
+    "procedural-gen",
+    "rpg",
+    "save-systems",
+    "steam-publish"
+  ],
+  "files": [
+    {
+      "source": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+      "installed": ".agents/skills/ai-behavior-trees-utility-ai/SKILL.md",
+      "gitBlob": "4fe71b48dc6fc194dc8ceeccf2f5624d7bef6f83",
+      "bytes": 10327,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/ai-behavior-trees-utility-ai/references/behavior-tree-core.md",
+      "installed": ".agents/skills/ai-behavior-trees-utility-ai/references/behavior-tree-core.md",
+      "gitBlob": "0c04d8b3e15dac79d3713d59d7e4a9da0a94ac7f",
+      "bytes": 18663,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/ai-behavior-trees-utility-ai/references/best-practices-and-pitfalls.md",
+      "installed": ".agents/skills/ai-behavior-trees-utility-ai/references/best-practices-and-pitfalls.md",
+      "gitBlob": "b8e8ee13f7bcae73a5498d67582c166e797ea7cc",
+      "bytes": 5261,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/ai-behavior-trees-utility-ai/references/practical-examples.md",
+      "installed": ".agents/skills/ai-behavior-trees-utility-ai/references/practical-examples.md",
+      "gitBlob": "a58eae38bada9fdd8f51b2ae0f07e2788f9a99aa",
+      "bytes": 8267,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/ai-behavior-trees-utility-ai/references/utility-ai-system.md",
+      "installed": ".agents/skills/ai-behavior-trees-utility-ai/references/utility-ai-system.md",
+      "gitBlob": "6e835d611472e23e6c88b9ce36b80978a70e93d8",
+      "bytes": 9505,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/audio-design/SKILL.md",
+      "installed": ".agents/skills/audio-design/SKILL.md",
+      "gitBlob": "d5d70e7e4b512913956b233972225d360219a5ff",
+      "bytes": 11520,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/audio-design/references/adaptive-music.md",
+      "installed": ".agents/skills/audio-design/references/adaptive-music.md",
+      "gitBlob": "29df404ec13b0e75778690d9d568b48cfaab7238",
+      "bytes": 5399,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/SKILL.md",
+      "installed": ".agents/skills/create-game-assets/SKILL.md",
+      "gitBlob": "c6217f52c1fa979a41d406630ad200728c78b97c",
+      "bytes": 12844,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/agents/openai.yaml",
+      "installed": ".agents/skills/create-game-assets/agents/openai.yaml",
+      "gitBlob": "cba4fa772706ab7d0dac58426d47dc22d969926e",
+      "bytes": 231,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/assets/art-direction-brief.md",
+      "installed": ".agents/skills/create-game-assets/assets/art-direction-brief.md",
+      "gitBlob": "faf39aea6196fcc9e97c6ea249da57f1149cd8eb",
+      "bytes": 858,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/assets/asset-manifest.json",
+      "installed": ".agents/skills/create-game-assets/assets/asset-manifest.json",
+      "gitBlob": "548ee4867df3f4a9d49a5134e18b0759d046fd7c",
+      "bytes": 969,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/references/art-direction.md",
+      "installed": ".agents/skills/create-game-assets/references/art-direction.md",
+      "gitBlob": "3cc0543a7f5d58805ff03d133a3881a66e67b21b",
+      "bytes": 3876,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/references/provenance.md",
+      "installed": ".agents/skills/create-game-assets/references/provenance.md",
+      "gitBlob": "a62a0d2a1fe7e14ab57a6487b332ca5f190f8770",
+      "bytes": 2605,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/references/raster-pipeline.md",
+      "installed": ".agents/skills/create-game-assets/references/raster-pipeline.md",
+      "gitBlob": "b3847203522812b119f1094c0421f38fb55e1e72",
+      "bytes": 4261,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/references/three-d-pipeline.md",
+      "installed": ".agents/skills/create-game-assets/references/three-d-pipeline.md",
+      "gitBlob": "2ea07a3a9b5395aa58542c15bd1b623fe4a4c1d1",
+      "bytes": 3163,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/scripts/asset_report.py",
+      "installed": ".agents/skills/create-game-assets/scripts/asset_report.py",
+      "gitBlob": "55277537cc260e9c541d11fb6825472c28794f46",
+      "bytes": 5476,
+      "mode": "100755"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/scripts/build_preview_sheet.py",
+      "installed": ".agents/skills/create-game-assets/scripts/build_preview_sheet.py",
+      "gitBlob": "de7c5f6826870788558079065dc7bfb0dba872c4",
+      "bytes": 3437,
+      "mode": "100755"
+    },
+    {
+      "source": "skills/disciplines/create-game-assets/scripts/requirements.txt",
+      "installed": ".agents/skills/create-game-assets/scripts/requirements.txt",
+      "gitBlob": "7b8376b4b2b25afe71534d694f72004cb66ca220",
+      "bytes": 15,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/dialogue-systems/SKILL.md",
+      "installed": ".agents/skills/dialogue-systems/SKILL.md",
+      "gitBlob": "f7532646b266159ff927afaf41ae38f522416edb",
+      "bytes": 10767,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/dialogue-systems/references/ink-and-yarn.md",
+      "installed": ".agents/skills/dialogue-systems/references/ink-and-yarn.md",
+      "gitBlob": "80b2a455aee890d5daf0b85d870f73af0299615b",
+      "bytes": 6223,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/dialogue-systems/references/runner.md",
+      "installed": ".agents/skills/dialogue-systems/references/runner.md",
+      "gitBlob": "eafe14283d0f47d6015e9b52accdb073168c8ffb",
+      "bytes": 7964,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/game-ai/SKILL.md",
+      "installed": ".agents/skills/game-ai/SKILL.md",
+      "gitBlob": "44832c77908c2707538dbf819ea736380c8cde43",
+      "bytes": 7928,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/game-ai/references/fsm-perception-steering.md",
+      "installed": ".agents/skills/game-ai/references/fsm-perception-steering.md",
+      "gitBlob": "3f6edc938e3b55f923ae525cd842f588ae4a6f1e",
+      "bytes": 6618,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/game-ai/references/pathfinding.md",
+      "installed": ".agents/skills/game-ai/references/pathfinding.md",
+      "gitBlob": "76a02e86d61cda26787388b77e76be7c4c40ab23",
+      "bytes": 7667,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/game-feel/SKILL.md",
+      "installed": ".agents/skills/game-feel/SKILL.md",
+      "gitBlob": "2dd1df236afdf076b75efea8ee27bd286915f655",
+      "bytes": 9574,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/game-feel/references/feedback-recipes.md",
+      "installed": ".agents/skills/game-feel/references/feedback-recipes.md",
+      "gitBlob": "2167a37ed7c5e2c3ac34a0313ed494ef170a066d",
+      "bytes": 5529,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/game-ui-ux/SKILL.md",
+      "installed": ".agents/skills/game-ui-ux/SKILL.md",
+      "gitBlob": "c1b5103e58870bc67300c0e51ba54aae59f82e1b",
+      "bytes": 10287,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/game-ui-ux/references/layout-and-flow.md",
+      "installed": ".agents/skills/game-ui-ux/references/layout-and-flow.md",
+      "gitBlob": "024a83b6bbd4a938acfb316bece35f633f597cd6",
+      "bytes": 7677,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/input-systems/SKILL.md",
+      "installed": ".agents/skills/input-systems/SKILL.md",
+      "gitBlob": "06f41674a3469e24a39d83c4aa689671f42c3b65",
+      "bytes": 13781,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/input-systems/references/buffering-and-accessibility.md",
+      "installed": ".agents/skills/input-systems/references/buffering-and-accessibility.md",
+      "gitBlob": "6ba8875651873572c2bb35b65745e06094c29d25",
+      "bytes": 4065,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/level-design/SKILL.md",
+      "installed": ".agents/skills/level-design/SKILL.md",
+      "gitBlob": "1dcab88bfed9a7aeb0bc7afa672b1e0c394261bb",
+      "bytes": 12347,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/level-design/references/pacing-and-flow.md",
+      "installed": ".agents/skills/level-design/references/pacing-and-flow.md",
+      "gitBlob": "f552854cae34659e233ce9edaea7ac6072317862",
+      "bytes": 4064,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/performance-optimization/SKILL.md",
+      "installed": ".agents/skills/performance-optimization/SKILL.md",
+      "gitBlob": "b2520760eed18339765aeccf52fb13eb2922541a",
+      "bytes": 12756,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/performance-optimization/references/profiling-and-budgets.md",
+      "installed": ".agents/skills/performance-optimization/references/profiling-and-budgets.md",
+      "gitBlob": "993070ba8175bf8295e11503b07135f568cc558e",
+      "bytes": 8020,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/procedural-gen/SKILL.md",
+      "installed": ".agents/skills/procedural-gen/SKILL.md",
+      "gitBlob": "356e09cbf880d966768e9a7707aa58e2e06ef102",
+      "bytes": 10474,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/procedural-gen/references/dungeon-generation.md",
+      "installed": ".agents/skills/procedural-gen/references/dungeon-generation.md",
+      "gitBlob": "d34260d9a40c145eb5d97de00b79e124677bc7bf",
+      "bytes": 9013,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/procedural-gen/references/noise.md",
+      "installed": ".agents/skills/procedural-gen/references/noise.md",
+      "gitBlob": "7568a6973526375fd7091ef933d2d91f4d0a9651",
+      "bytes": 4610,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/save-systems/SKILL.md",
+      "installed": ".agents/skills/save-systems/SKILL.md",
+      "gitBlob": "f01f75fe536802f5093aa707b3115042b8d0a654",
+      "bytes": 11764,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/disciplines/save-systems/references/versioning-and-migration.md",
+      "installed": ".agents/skills/save-systems/references/versioning-and-migration.md",
+      "gitBlob": "84ff706bbf6cd60e500502a6b65b75db743a6570",
+      "bytes": 6822,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/genres/rpg/SKILL.md",
+      "installed": ".agents/skills/rpg/SKILL.md",
+      "gitBlob": "5bc9913945421621b2c9348500ab41cd9989e597",
+      "bytes": 7483,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/genres/rpg/references/stats-combat-quests.md",
+      "installed": ".agents/skills/rpg/references/stats-combat-quests.md",
+      "gitBlob": "94e6e9d45d62a17dc738adacc04320cd258b0efc",
+      "bytes": 5382,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/SKILL.md",
+      "installed": ".agents/skills/game-docs/SKILL.md",
+      "gitBlob": "849f6e2fa5bbe10409b5a97fc06b71caa4f1ab9c",
+      "bytes": 9386,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/agents/openai.yaml",
+      "installed": ".agents/skills/game-docs/agents/openai.yaml",
+      "gitBlob": "a641d55e3b513d47fa28c61bfde0c12d5300277f",
+      "bytes": 228,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/references/architecture-template.md",
+      "installed": ".agents/skills/game-docs/references/architecture-template.md",
+      "gitBlob": "6f9fc8efb9bdb1dc1a2196f8fc72f429cb7f7e77",
+      "bytes": 2601,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/references/doc-rules.md",
+      "installed": ".agents/skills/game-docs/references/doc-rules.md",
+      "gitBlob": "ceccd244b1417bb7724e05e5ad70c9a4b3bc6586",
+      "bytes": 4566,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/references/feature-templates.md",
+      "installed": ".agents/skills/game-docs/references/feature-templates.md",
+      "gitBlob": "8006e9d28efb4fdfc8d1a96dae2a7eb2bb9ae6c0",
+      "bytes": 4253,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/references/gdd-template.md",
+      "installed": ".agents/skills/game-docs/references/gdd-template.md",
+      "gitBlob": "c34bf67e38cce562baef493cac693226ece8f80f",
+      "bytes": 3712,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/references/workflow-modes.md",
+      "installed": ".agents/skills/game-docs/references/workflow-modes.md",
+      "gitBlob": "0840a6bc6ca68eaf9e98ce5dc34cf0dfab180a42",
+      "bytes": 8607,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/game-docs/scripts/check_docs.py",
+      "installed": ".agents/skills/game-docs/scripts/check_docs.py",
+      "gitBlob": "a39b70b4e409ffc593b9dcafe548b8a18103714c",
+      "bytes": 29851,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/steam-publish/SKILL.md",
+      "installed": ".agents/skills/steam-publish/SKILL.md",
+      "gitBlob": "7aab2bb719964bf064e5a5bd9a34e3196cffd35b",
+      "bytes": 15185,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/steam-publish/references/steampipe-build-scripts.md",
+      "installed": ".agents/skills/steam-publish/references/steampipe-build-scripts.md",
+      "gitBlob": "0d12fc59ae9e88317070312d3026deb24b78f14d",
+      "bytes": 11359,
+      "mode": "100644"
+    },
+    {
+      "source": "skills/workflows/steam-publish/scripts/check_steam_build.py",
+      "installed": ".agents/skills/steam-publish/scripts/check_steam_build.py",
+      "gitBlob": "0138e3977e27a172c7d24528a6104ea80c6fac80",
+      "bytes": 45851,
+      "mode": "100644"
+    },
+    {
+      "source": "LICENSE",
+      "installed": "third_party/gamedev-agent-skills/LICENSE",
+      "gitBlob": "c7fc0c6d59cb8129a0e30fe13f5a6118f3933c44",
+      "bytes": 11395,
+      "mode": "100644"
+    },
+    {
+      "source": "NOTICE",
+      "installed": "third_party/gamedev-agent-skills/NOTICE",
+      "gitBlob": "d4204881c3f79f39151a53a6aae476b188a8c51f",
+      "bytes": 883,
+      "mode": "100644"
+    }
+  ]
+}

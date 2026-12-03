@@ -1,4 +1,9 @@
 # AV-TWWE — Changelog
+## Gameplay workflow checkpoint — after Alpha 17, before Alpha 18 (2026-12-03)
+- Owner approved selective adoption of `gamedev-skills/awesome-gamedev-agent-skills`, pinned to `93d39af1870675611f2542b4aa417cd42b2314a0` (15 skills, 52 skill files + LICENSE/NOTICE). Original files are byte-identical to upstream; Git blob manifest recorded. No runtime dependency, no game engine switch, no third-party script execution.
+- Added branch-aware handoff and explicit routing in AGENTS.md/CLAUDE.md; corrected stale gameplay resume links. See `docs/GAMEDEV-SKILLS.md`.
+- Gameplay remains Alpha 17 implementation `919c4459e4dc9c9a7d19ca9908cd2a8555d9feb4`; no files in prototype changed. Previous Alpha 17 test evidence is compatibility-harness only, not a new test run or release. Next gameplay Alpha 18 is independent egg discovery/incubation.
+
 ## Checkpoint 004 — Shared AI handoff (2026-11-25)
 - Shared agent rules, Claude instructions, decision log, asset registry and task ART-003-B01 created.
 - Concept reference binary uploads remain pending; no production trainer, viewer or playable build claimed.

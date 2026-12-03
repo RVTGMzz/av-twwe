@@ -19,4 +19,15 @@ Date: 2026-11-25. Status meanings: LOCKED = explicitly approved direction; WORKI
 | D014 | LOCKED | Shared GitHub handoff across Claude Code machines and Codex; no chat-history dependency; GitHub Free preference. |
 | D015 | OPEN | Engine, brand final artwork, first region, production sprite QA, currency, exact capture/growth numbers. |
 
+## Subsequent gameplay and workflow decisions (core-loop)
+
+| ID | Status | Decision |
+|---|---|---|
+| D016 | LOCKED | Padpire (kin_0025), Objectborn Rare Tide/Veil Drain Tank, evolves at Lv.32 into Maxipire; keep Crumbula as its own family. See Alpha 12 and subsequent prototype docs. |
+| D017 | LOCKED | Kin family: direct live offspring, not eggs; same species, opposite sex, generation-1 parents; milestones Lv.30 and 50; generation 2 cannot reproduce. Exactly 7899/100/1 tickets out of 8000 for one/two/three offspring; no modifiers to litter size; persist result when registering. |
+| D018 | LOCKED | Egg discovery and incubation are independent of breeding; eggs hatch generation-1 Kin; preserve a separate egg system and possible egg-exclusive species. Sources and exact incubation rules are future working design, not implemented. |
+| D019 | LOCKED | Only one cosmetic alternate-color variant; no mutation grades and no combat power bonus. |
+| D020 | WORKING | Use Chroma (Dị Sắc) as the working name, replacing prior terminology in the current UI; 1/512 prototype odds, palette filters pending production sprite art; name clearance and final odds not claimed. |
+| D021 | LOCKED | Owner approved importing a curated subset of upstream gamedev agent skills to the Aevoria repo, without changing the game engine or gameplay. The 15 selected guides supplement project-specific rules; preserve upstream license/provenance and scope. See docs/GAMEDEV-SKILLS.md. |
+
 Sources: docs/design.md, balance.md, aspects.md, starter-duo.md, brand-assets.md, art-pipeline.md and owner design conversation. Matchup table and icons are baseline for testing; do not claim gameplay balanced before playtest.
