@@ -18,3 +18,7 @@
 
 ## Next concrete task
 Alpha 18: independent Egg Hunter/egg incubation (not kin breeding). Read `prototype/alpha17/DESIGN-KIN-FAMILY.md` and relevant imported guides: procedural-gen, save-systems, rpg; then UI guide as needed. Plan eligible nest/quest/boss/cave/event sources, generation-1 hatch, possible egg-exclusive Kin, deterministic timers and persistent outcomes; distinguish proposals from locked rules. Prevent loss, duplication and reroll via normal reload. Preserve all existing systems and Chroma/breeding odds; use a new prototype directory and save migration. Do not implement unapproved release or engine migration. Art polish and device testing remain separate tasks.
+
+## Art checkpoint — 2026-12-09
+- Owner accepted Moffi V5 as approved Kin sprite reference. Exact archive stored in Library /Aevoria/Sprites/Approved/Moffi_Sprite_Test_Kit_v5.zip, SHA256 a0c620b575aeeaf1a5f5d576d3205633552ca4421850ea932434dc89309e0173. Approval on experiment/sprite-forge-moffi commit 0e26764f8393509933e1ebfc38f190d84bd052f7. Binary upload to GitHub and real game integration pending. Do not regenerate approved V5. Asset registry updated.
+- Male/female original V3 concept recovered on experiment/trainer-sprite-rebuild (db6627c8fb56ee3b2c83c7a842eb110b855f24fc), task docs/tasks/ART-TRAINER-REBUILD-001.md. New masters and animations pending; preserve modular clothing/hair, 8 directions, asymmetric details. Use separate branch; no gameplay changes in this checkpoint.

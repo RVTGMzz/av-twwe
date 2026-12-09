@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "AV-TWWE",
-  "updated": "2026-11-25",
+  "updated": "2026-12-09",
   "policy": "Repo paths are intended unless storage_status is in_repo; concept is not production.",
   "assets": [
     {
@@ -58,6 +58,56 @@
       "storage_status": "not_created",
       "review_status": "planned",
       "task": "ART-003-B01"
+    },
+    {
+      "id": "kin.moffi.sprite.v5",
+      "kin_id": "kin_0001",
+      "path": "assets/kin/kin_0001/v5/",
+      "storage_status": "owner_library_archive_verified_pending_git_import",
+      "review_status": "owner_visual_approved_sprite_standard_runtime_pending",
+      "format": "png_atlases_and_json",
+      "dimensions": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        54
+      ],
+      "direction_order": [
+        "N",
+        "NE",
+        "E",
+        "SE",
+        "S",
+        "SW",
+        "W",
+        "NW"
+      ],
+      "base_frames": 240,
+      "palette_variants": [
+        "normal",
+        "chroma"
+      ],
+      "archive": "/Aevoria/Sprites/Approved/Moffi_Sprite_Test_Kit_v5.zip",
+      "archive_bytes": 20226765,
+      "sha256": "a0c620b575aeeaf1a5f5d576d3205633552ca4421850ea932434dc89309e0173",
+      "approval_ref": "0e26764f8393509933e1ebfc38f190d84bd052f7",
+      "notes": "Owner approved V5 on 2026-12-09. Library upload confirmed; binary atlas import and in-game validation pending. Do not substitute V1-V4. Kin visual/animation QA baseline; existing trainer remains modular and taller."
+    },
+    {
+      "id": "trainer.rebuild.reference.v3",
+      "path": "assets/concepts/trainer-master-v3.webp",
+      "storage_status": "in_repo_on_trainer_rebuild_branch",
+      "review_status": "original_concept_owner_approved_new_sprite_pending",
+      "source_ref": "db6627c8fb56ee3b2c83c7a842eb110b855f24fc",
+      "source_branch": "experiment/trainer-sprite-rebuild",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "task": "docs/tasks/ART-TRAINER-REBUILD-001.md",
+      "notes": "Original male/female V3 board plus 16 legacy direction masters recovered. Female V4 supplemental draft missing SW; preserve ponytail asymmetry. No new sprite generated."
     }
   ]
 }

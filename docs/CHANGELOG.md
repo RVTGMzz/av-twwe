@@ -1,4 +1,8 @@
 # AV-TWWE — Changelog
+## Art approval checkpoint — 2026-12-09
+- Moffi Sprite Lab V5 approved as Kin visual standard; exact complete ZIP archived to owner's Library and registered; no runtime import yet.
+- Recovered original Trainer Master V3 male/female and 16 direction masters; isolated rebuild task created on experiment/trainer-sprite-rebuild. Preserve modular architecture and original identities. No new trainer art or gameplay modifications.
+
 ## Gameplay workflow checkpoint — after Alpha 17, before Alpha 18 (2026-12-03)
 - Owner approved selective adoption of `gamedev-skills/awesome-gamedev-agent-skills`, pinned to `93d39af1870675611f2542b4aa417cd42b2314a0` (15 skills, 52 skill files + LICENSE/NOTICE). Original files are byte-identical to upstream; Git blob manifest recorded. No runtime dependency, no game engine switch, no third-party script execution.
 - Added branch-aware handoff and explicit routing in AGENTS.md/CLAUDE.md; corrected stale gameplay resume links. See `docs/GAMEDEV-SKILLS.md`.

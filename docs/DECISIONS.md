@@ -31,3 +31,7 @@ Date: 2026-11-25. Status meanings: LOCKED = explicitly approved direction; WORKI
 | D021 | LOCKED | Owner approved importing a curated subset of upstream gamedev agent skills to the Aevoria repo, without changing the game engine or gameplay. The 15 selected guides supplement project-specific rules; preserve upstream license/provenance and scope. See docs/GAMEDEV-SKILLS.md. |
 
 Sources: docs/design.md, balance.md, aspects.md, starter-duo.md, brand-assets.md, art-pipeline.md and owner design conversation. Matchup table and icons are baseline for testing; do not claim gameplay balanced before playtest.
+
+## Art approvals — 2026-12-09
+- LOCKED: Moffi V5 is the approved Kin sprite/animation visual reference (owner acceptance in Sprite Lab; actual gameplay integration and device QA remain pending). Use the exact archived pack registered in ASSET_REGISTRY.json; keep grounded breathing in NE/NW.
+- WORKING: Rebuild both player trainers from the recovered approved Trainer Master V3 designs, using Moffi V5 quality/QA workflow while retaining taller trainer scale, distinct asymmetrical features and modular skin/layer system. See isolated trainer rebuild task; new visual approval pending.
