@@ -1,0 +1,57 @@
+{
+  "revision": "V5.4",
+  "owner_approved": {
+    "walk_S": {
+      "pixel_sha256": "acd41a7549e2579c93761e7ba0f1b65440996ee0c4fef7ea9eed4fd0603b3250",
+      "durations_ms": [
+        155,
+        165,
+        155,
+        165
+      ]
+    },
+    "walk_E": {
+      "pixel_sha256": "755b13bb016d5e31c6bb3bbf32ba4e70e41e23a1c07fb6c6d97e5286ef8d37e0",
+      "durations_ms": [
+        155,
+        165,
+        155,
+        165
+      ]
+    },
+    "run_S": {
+      "pixel_sha256": "f2728fe8bb02e6a7620a7922a5155ced5c1804c9e3809980c590220f52d5edc8",
+      "durations_ms": [
+        120,
+        105,
+        120,
+        105
+      ]
+    }
+  },
+  "pending": [
+    "walk_SW",
+    "walk_W",
+    "walk_NW",
+    "walk_N",
+    "walk_NE",
+    "walk_SE",
+    "run_SW",
+    "run_W",
+    "run_NW",
+    "run_N",
+    "run_NE",
+    "run_E",
+    "run_SE"
+  ],
+  "cell": [
+    80,
+    96
+  ],
+  "anchor": [
+    40,
+    94
+  ],
+  "archive_sha256": "75815ba012c349c2f9ccb6c5eb4fa6dc1b7a54a4f3f61df57e618c5dc9396e05",
+  "status": "idle_candidate_and_locked_baseline_no_new_locomotion"
+}
